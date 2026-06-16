@@ -1,5 +1,5 @@
 {
-	"name": "valgach",
+	"name": "cybervalhalla-cloudflare-workers-test",
 	"main": "src/index.ts",
 	"compatibility_date": "2026-06-16",
 	"compatibility_flags": ["global_fetch_strictly_public", "nodejs_compat"],
