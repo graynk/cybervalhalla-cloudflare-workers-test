@@ -1,0 +1,25 @@
+{
+	"name": "valgach",
+	"version": "0.0.1",
+	"private": true,
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev",
+		"start": "wrangler dev",
+		"test": "vitest",
+		"cf-typegen": "wrangler types",
+		"prettier": "prettier --write ."
+	},
+	"dependencies": {
+		"cheerio": "^1.0.0"
+	},
+	"devDependencies": {
+		"node-addon-api": "^8.8.0",
+		"node-gyp": "^13.0.0",
+		"@cloudflare/vitest-pool-workers": "^0.12.4",
+		"typescript": "^5.5.2",
+		"vitest": "~3.2.0",
+		"wrangler": "^4.101.0",
+		"prettier": "^3.8.4"
+	}
+}

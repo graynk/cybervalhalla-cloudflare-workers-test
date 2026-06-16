@@ -1,0 +1,13 @@
+{
+	"name": "valgach",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-06-16",
+	"compatibility_flags": ["global_fetch_strictly_public", "nodejs_compat"],
+	"assets": {
+		// The path to the directory containing the `index.html` file to be served at `/`
+		"directory": "./public",
+	},
+	"observability": {
+		"enabled": true,
+	},
+}
